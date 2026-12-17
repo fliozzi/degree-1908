@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A polynomial of degree 1908 — a mathematical curiosity</title>
+<meta name="description" content="Three conics, two tangent circles, and an irreducible polynomial of degree 1908: 1909 integer coefficients, up to 3868 digits. Not of much use, except as a curiosity. Free on Zenodo, DOI 10.5281/zenodo.25349680.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Fernando Ángel">
+<meta property="og:title" content="A polynomial of degree 1908">
+<meta property="og:description" content="Three conics, two tangent circles, and an irreducible polynomial of degree 1908: 1909 integer coefficients, up to 3868 digits. Not of much use, except as a curiosity. Free on Zenodo, DOI 10.5281/zenodo.25349680.">
+<meta property="og:url" content="https://fliozzi.github.io/degree-1908/">
+<meta property="og:image" content="https://fliozzi.github.io/degree-1908/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A polynomial of degree 1908">
+<meta name="twitter:description" content="Three conics, two tangent circles, and an irreducible polynomial of degree 1908. Not of much use, except as a curiosity.">
+<meta name="twitter:image" content="https://fliozzi.github.io/degree-1908/cover.png">
+<style>
+  :root { --ink:#262430; --gray:#6e6a7c; --bg:#f6f4fa; --line:#d9d5e6; --accent:#5a3fa3; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; padding:0; background:var(--bg); color:var(--ink); }
+  body { font: 18px/1.6 "Segoe UI", system-ui, -apple-system, Arial, sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 22px 64px; }
+  .kicker { letter-spacing:.18em; text-transform:uppercase; font-size:13px; font-weight:600; color:var(--gray); margin:0 0 8px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight:700; font-size: clamp(34px, 6.4vw, 56px); line-height:1.08; margin:0 0 10px; }
+  .by { color:var(--gray); margin:0 0 28px; font-size:16px; }
+  p { margin:0 0 18px; }
+  .lead { font-size:20px; }
+  .cta { display:block; margin:30px 0 14px; padding:18px 22px; border-radius:14px; background:var(--accent); color:#fff; text-decoration:none; text-align:center; font-weight:600; font-size:18px; box-shadow:0 6px 18px rgba(58,40,110,.25); }
+  .cta:hover { background:#4a3187; }
+  .doi { text-align:center; color:var(--gray); font-size:15px; margin:0 0 34px; }
+  figure { margin:26px 0; text-align:center; }
+  figure img { max-width:100%; height:auto; border-radius:10px; box-shadow:0 6px 22px rgba(40,30,80,.14); background:#fff; }
+  figcaption { color:var(--gray); font-size:14px; margin-top:8px; }
+  hr { border:0; border-top:1px solid var(--line); margin:38px 0 22px; }
+  footer { color:var(--gray); font-size:14px; }
+  footer a { color:var(--accent); }
+  code { font-size:.95em; }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">A mathematical curiosity</p>
+  <h1>A polynomial of degree 1908</h1>
+  <p class="by">Fernando Ángel · December 2026</p>
+
+  <p class="lead">Some problems are worth solving simply because the answer turns out to be
+  magnificent.</p>
+
+  <p>Take a parabola, an ellipse and a hyperbola that share their two foci and pass through a
+  common point, and two circles tangent to them: one tangent to all three curves, the other
+  tangent to the parabola and the hyperbola and externally tangent to the first. Ask for the
+  ratio r₁/r₂ of their radii — and for the degree of its minimal polynomial over ℚ.</p>
+
+  <p>The answer is 1908. The minimal polynomial of r₁/r₂ is irreducible, of degree 1908, and
+  its 1909 integer coefficients run up to 3868 decimal digits: 6.6 MB of pure arithmetic.</p>
+
+  <p>Honestly, it is not of much use, except as a curiosity. It took five days — from 12 to
+  17 December 2026 — to find it and reconstruct it in full, and it is now freely available on
+  Zenodo: the polynomial, the problem and solution cards, a short guide, and a SageMath script
+  that imports the polynomial and solves it — computing its roots and locating the root of
+  interest directly.</p>
+
+  <a class="cta" href="https://doi.org/10.5281/zenodo.25349680">Download the polynomial on Zenodo →</a>
+  <p class="doi">DOI <a href="https://doi.org/10.5281/zenodo.25349680">10.5281/zenodo.25349680</a> · CC BY 4.0</p>
+
+  <figure>
+    <img src="tarjeta_A6_EN.png" alt="Problem card: three conics and two tangent circles" width="1240" height="1748">
+    <figcaption>Problem card · <a href="https://doi.org/10.5281/zenodo.25349680">Zenodo record</a></figcaption>
+  </figure>
+
+  <figure>
+    <img src="tarjeta_A5_EN.png" alt="Solution card: degrees over Q" width="2480" height="1843">
+    <figcaption>Solution card · <a href="https://doi.org/10.5281/zenodo.25349680">Zenodo record</a></figcaption>
+  </figure>
+
+  <hr>
+  <footer>
+    <p>Fernando Ángel · 2026 · DOI <a href="https://doi.org/10.5281/zenodo.25349680">10.5281/zenodo.25349680</a></p>
+    <p>All files released under CC BY 4.0 · <a href="https://zenodo.org/records/25349680">zenodo.org/records/25349680</a></p>
+  </footer>
+</main>
+</body>
+</html>
